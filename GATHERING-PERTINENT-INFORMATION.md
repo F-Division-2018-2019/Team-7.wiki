@@ -21,8 +21,8 @@ Pick and place robots are usually mounted on a stable stand, strategically posit
 * CONVEYOR BELT  : 
                   For the automation in the industries as well as in IT companies machines should be designing models we need proper machines such as conveyor belt .The conveyor belt is the important tool to automated machines .Many industries can use pick and throw machine which can be run by conveyor belt. A conveyor belt is the carrying medium of a belt conveyor system .A belt conveyor system is one of many types systems .A belt conveyor system consists of two or more pulleys , with an endless loop of carrying medium ,the conveyor belt ,that rotates about them .One or both of the pulleys are powered ,moving the belt and the material on the belt forward. The powered pulley is called idler pulley .There are two main industrial classes of belt conveyors ;those in general material handling such as the moving boxes along inside a factory and bulk material handling such as those used to carry large volumes of resources and agricultural materials such as grain,salt ,coal and many more. The conveyor belt is essential to bring industries into automation.
 
-
-
+* MICROPROCESSOR  : 
+                  A microprocessor controls all functions of the CPU, or central processing unit, of a computer or other digital device. The microprocessor functions as an artificial brain. The entire function of the CPU is controlled by a single integrated circuit. The microprocessor is programmed to give and receive instructions from other components of the device. The system can control everything from small devices such as calculators and mobile phones, to large automobiles.
                  
                
 
