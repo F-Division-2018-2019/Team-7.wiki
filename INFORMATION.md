@@ -15,6 +15,8 @@ https://youtu.be/6yrD533h4PY https://youtu.be/cifXbfOHxNY https://youtu.be/jNPhS
 * IR SENSOR : 
    An infared sensor is an electronic device ,that emits in order to sense some aspects of the sorroundings.An IR sensor can measure the heat of an object as well as detects the motion .These types of sensors measure only infrared radiation , rather than emitting it that is called as passive IR sensor . Usually in infrared spectrum , all the objects radiate some form of thermal radiations . These types of radiations are invisible to our eyes, that can be detected by an infrared sensor .The emitter is simply an IR  LED and the detector is simply an IR  photodiode which is sensitive  to IR light of the same wavelight as that emitted by IR LED       
 
+![](http://maxembedded.files.wordpress.com/2013/07/circuit-discription-new.png?resize=470%2C415)
+
 * DC MOTORS : 
           A DC motor is a device which converts electrical energy into mechanical energy.It  is a vital importance for the industry today and is equally  important for engineers to look into the working principle of DC motor in details that we have discussed in this article
 
