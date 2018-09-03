@@ -17,7 +17,9 @@ Pick and place robots are usually mounted on a stable stand, strategically posit
 
 * IC COMPONENTS : 
                  Integrated circuit (IC), also called microelectronic circuit, microchip, or chip, an assembly of electronic components, fabricated as a single unit, in which miniaturized active devices (e.g., transistors and diodes) and passive devices (e.g., capacitors and resistors) and their interconnections are built up on a thin substrate of semiconductor material (typically silicon).
-* 
+
+* CONVEYOR BELT  : 
+                 
                
 
 
