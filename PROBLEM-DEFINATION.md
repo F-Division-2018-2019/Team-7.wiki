@@ -12,9 +12,4 @@ CLIENTS : MADHU ASUNDI
 |5|should the machine be portable ?|function|yes|
 |6|should the expences not exceed rs.100000|constraint|yes|
 
-> priority among various objectives is set through a technique called pair wise comaparision chart(pcc)
-| objective|dimensions |quality|
-|----------|-----------|-------|
-|dimensions| ****| 0|
-|quality|1|****|
  
