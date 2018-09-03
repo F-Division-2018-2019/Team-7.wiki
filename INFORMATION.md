@@ -25,6 +25,8 @@ https://youtu.be/6yrD533h4PY https://youtu.be/cifXbfOHxNY https://youtu.be/jNPhS
 * IC COMPONENTS : 
                  Integrated circuit (IC) is also called  microelectronic circuit , microchip ,or chip ,an assembly of electronic components  fabricated as single unit , in which miniaturized active devices(eg. capacitors and resistors) and their interconnections are built up on a thin substrate of semiconductor material 
 
+https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiZm-vHnJ_dAhWMpY8KHTYqDCQQjRx6BAgBEAU&url=http%3A%2F%2Fwww.ibselectronics.com%2Fibsstore%2Fptc-pt6964-s-led-driver-ic-led-controller-driven-on-a-1-5-to-1-8-duty-factor.html&psig=AOvVaw0hXknmSpOX1PNY6ilpT6ik&ust=1536077431193536
+
 * CONVEYOR BELT  : 
                   For the automation in the industries as well as in IT companies machines should be designing models we need proper machines such as conveyor belt .The conveyor belt is the important tool to automated machines .Many industries can use pick and throw machine which can be run by conveyor belt. A conveyor belt is the carrying medium of a belt conveyor system .A belt conveyor system is one of many types systems .A belt conveyor system consists of two or more pulleys , with an endless loop of carrying medium ,the conveyor belt ,that rotates about them .
 
