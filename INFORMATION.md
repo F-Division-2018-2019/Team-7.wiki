@@ -6,8 +6,10 @@ In earlier days due to lack of machines and equipments many industries were faci
 ## PICK AND PLACE ROBOTS
 Pick and place robots have become commonplace in today’s manufacturing environment. Typically relegated to simple, repetitive and monotonous tasks that robots naturally excel at, pick and place robots bring a number of benefits for manufacturers.
 Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope. Advanced vision systems enable them to grasp and move objects on a conveyor belt, which can be used in a variety of different ways.
+ ### RELATED LINKS TO THE COURSE PROJECT
+https://youtu.be/6yrD533h4PY https://youtu.be/cifXbfOHxNY https://youtu.be/jNPhSK6JKXU https://youtu.be/kLecuN2r_vI https://youtu.be/klbELLi4meA https://youtu.be/7-FvM5de2dw https://youtu.be/BVId0pzACQ4 https://youtu.be/eKkJN7WkCfw
 
-
+ Add a custom footer
 ## COMPONENTS USED FOR COURSE PROJECT
 * IR SENSOR : 
                An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED.     
