@@ -5,7 +5,7 @@ CLIENTS : MADHU ASUNDI
 # QUESTIONS FROM CLIENTS 
 |S.NO|QUESTIONS|TYPE OF QUESTION|ANSWERS TO THE QUESTIONS|
 |----|---------|----------------|------------------------|
-|1|What should be the quality of conveyor belt used?|objection|metalic|
+|1|What should be the quality of conveyor belt used?|objective|metalic|
 |2|should the robot be manual or automatic?|function|auotomatic|
 |3|should the machine include only the materials provided by the clients?|constraint|yes|
 |4|what should be the dimensions of conveyor belt?|objective|as the designer wishes|
