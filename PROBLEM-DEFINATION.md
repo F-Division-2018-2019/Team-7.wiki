@@ -11,4 +11,10 @@ CLIENTS : MADHU ASUNDI
 |4|what should be the dimensions of conveyor belt?|objective|as the designer wishes|
 |5|should the machine be portable ?|function|yes|
 |6|should the expences not exceed rs.100000|constraint|yes|
+
+> priority among various objectives is set through a technique called pair wise comaparision chart(pcc)
+| objective|dimensions |quality|
+|----------|-----------|-------|
+|dimensions| ****| 0|
+|quality|1|****|
  
