@@ -20,6 +20,8 @@ https://youtu.be/6yrD533h4PY https://youtu.be/cifXbfOHxNY https://youtu.be/jNPhS
 * DC MOTORS : 
           A DC motor is a device which converts electrical energy into mechanical energy.It  is a vital importance for the industry today and is equally  important for engineers to look into the working principle of DC motor in details that we have discussed in this article
 
+![](https://images-na.ssl-images-amazon.com/images/I/61gVdcidq2L._SX425_.jpg)
+
 * IC COMPONENTS : 
                  Integrated circuit (IC) is also called  microelectronic circuit , microchip ,or chip ,an assembly of electronic components  fabricated as single unit , in which miniaturized active devices(eg. capacitors and resistors) and their interconnections are built up on a thin substrate of semiconductor material 
 
