@@ -26,6 +26,7 @@ https://youtu.be/6yrD533h4PY https://youtu.be/cifXbfOHxNY https://youtu.be/jNPhS
 
 * MICROPROCESSOR  : 
                   A microprocessor controls all functions of the CPU, or central processing unit, of a computer or other digital device. The microprocessor functions as an artificial brain. The entire function of the CPU is controlled by a single integrated circuit. The microprocessor is programmed to give and receive instructions from other components of the device. The system can control everything from small devices such as calculators and mobile phones, to large automobiles.
+
                  
  ### DIRECT SOLUTIONS FOR NEED STATEMENT 
 1. Pick and throw machine.
