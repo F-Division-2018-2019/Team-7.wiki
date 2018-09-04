@@ -14,5 +14,8 @@ CLIENTS : MADHU ASUNDI
 
 |objective|dimensions|quality|
 |---------|----------|-------|
+|dimensions|****|0|
+|quality|1|****|
+
  problem defination:
 manufacture a conveyor belt using a durable quality  mmaterials which works automatically with neccessary materials provided.
