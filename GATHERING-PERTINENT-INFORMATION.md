@@ -10,7 +10,7 @@ Pick and place robots have become commonplace in todays manufacturing environmen
   ![](https://www.army.mil/e2/c/images/2018/04/05/512587/size0.jpg)
  
 ![](![](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg?auto=webp&width=901&crop=3:2))
- 
+ ![](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg?auto=webp&width=901&crop=3:2)
 ## COMPONENTS USED FOR COURSE PROJECT
 * IR SENSOR : 
    An infared sensor is an electronic device ,that emits in order to sense some aspects of the sorroundings.An IR sensor can measure the heat of an object as well as detects the motion .These types of sensors measure only infrared radiation , rather than emitting it that is called as passive IR sensor . Usually in infrared spectrum , all the objects radiate some form of thermal radiations . These types of radiations are invisible to our eyes, that can be detected by an infrared sensor .The emitter is simply an IR  LED and the detector is simply an IR  photodiode which is sensitive  to IR light of the same wavelight as that emitted by IR LED       
