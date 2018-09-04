@@ -6,7 +6,7 @@ In earlier days due to lack of machines and equipments many industries were faci
   
 
 ## PICK AND PLACE ROBOTS
-Pick and place robots have become commonplace in todays manufacturing environment .Typically relegated to simple , repetitive and monotonous tasks that robots naturally excel at pick and place robots bring a number of benefits for manufactures. Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope .Advanced vision systems enable them to grasp and move objects on a conveyor belt ,which can be used in a variety of different ways
+Pick and place robots have become commonplace in todays manufacturing environment .Typically relegated to simple , repetitive and monotonous tasks that robots naturally excel at pick and place robots bring a number of benefits for manufactures. Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope .Advanced vision systems enable them to grasp and move objects on a conveyor belt ,which can be used in a variety of different ways.
   ![](https://www.army.mil/e2/c/images/2018/04/05/512587/size0.jpg)
  ### RELATED LINKS TO THE COURSE PROJECT
 https://youtu.be/6yrD533h4PY https://youtu.be/cifXbfOHxNY https://youtu.be/jNPhSK6JKXU https://youtu.be/kLecuN2r_vI https://youtu.be/klbELLi4meA https://youtu.be/7-FvM5de2dw https://youtu.be/BVId0pzACQ4 https://youtu.be/eKkJN7WkCfw
