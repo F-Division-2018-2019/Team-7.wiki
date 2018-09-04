@@ -40,5 +40,5 @@ priority table:
 1.3 design a machine with available materials.
 
 
- problem defination:
+ PROBLEM DEFINATION:
 manufacture a machine using a durable quality  materials which works automatically with necessary materials provided.
