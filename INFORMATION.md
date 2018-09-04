@@ -2,7 +2,7 @@
 
 
 In earlier days due to lack of machines and equipments many industries were facing problems which created adverse effect on the country and even dueto lack of machine human effort had increased there were many workers in the industries . Many peoples had several diseases due to lack of automated machines especially in textile mills .So in this 21st century the days have been changed by humans which reduced the human efforts .In this era the automation have created a huge success very field .Hence , industrial automation plays a key role in solving the requirements of the campanies. Automation even help to make innovative products which an be used in future and which is more essential to develop a country . There are several machines such as conveyor belt which can be used for pick and throw machines .Hence in this way automation can be used in many factors.
-
+EXAMPLE
 
 ## PICK AND PLACE ROBOTS
 Pick and place robots have become commonplace in todays manufacturing environment .Typically relegated to simple , repetitive and monotonous tasks that robots naturally excel at pick and place robots bring a number of benefits for manufactures. Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope .Advanced vision systems enable them to grasp and move objects on a conveyor belt ,which can be used in a variety of different ways
