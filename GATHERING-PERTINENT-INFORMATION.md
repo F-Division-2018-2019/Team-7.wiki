@@ -9,7 +9,7 @@ In earlier days due to lack of machines and equipments many industries were faci
 Pick and place robots have become commonplace in todays manufacturing environment .Typically relegated to simple , repetitive and monotonous tasks that robots naturally excel at pick and place robots bring a number of benefits for manufactures. Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope .Advanced vision systems enable them to grasp and move objects on a conveyor belt ,which can be used in a variety of different ways.
   ![](https://www.army.mil/e2/c/images/2018/04/05/512587/size0.jpg)
  
-
+![](![](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg?auto=webp&width=901&crop=3:2))
  
 ## COMPONENTS USED FOR COURSE PROJECT
 * IR SENSOR : 
