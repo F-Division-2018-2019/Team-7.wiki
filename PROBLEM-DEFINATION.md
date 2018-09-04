@@ -12,4 +12,7 @@ CLIENTS : MADHU ASUNDI
 |5|should the machine be portable ?|function|yes|
 |6|should the expences not exceed rs.100000|constraint|yes|
 
- 
+|objective|dimensions|quality|
+|---------|----------|-------|
+ problem defination:
+manufacture a conveyor belt using a durable quality  mmaterials which works automatically with neccessary materials provided.
