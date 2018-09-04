@@ -30,26 +30,15 @@ Design a machine with durable quality and then dimensions.
 
 ### Establish function 
 
-|function|manual/automatic|cost|
-|--------|---------------|----|
-|manual/ automatic|****|1|
-|portable|0|****|
-
 ### priority table:
 1. automatic
 1. cost
-
+ 
 PROBLEM DEFINATION VERSION 1.2 : 
 
 Design a machine which works automatically and cost.
 
 ### Identify constraints 
-
-
-|constraints|materials available|cost|
-|-----------|------------------|----|
-|materials avaialble|****|1|
-|cost|0|****|
 
 
 Priority table:
