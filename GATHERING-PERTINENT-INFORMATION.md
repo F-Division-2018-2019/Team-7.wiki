@@ -42,11 +42,18 @@ Pick and place robots have become commonplace in todays manufacturing environmen
 3. industrial cargo warehouse 
               
 ## SOURCES
-1.BOOKS
-2.YOUTUBE 
-3.WWW.INSTUCTABLES.COM
-4.QUORA
+1. BOOKS
+1. YOUTUBE 
+1. WWW.INSTUCTABLES.COM
+1. QUORA
 
 ## REFERENCES
-1.https://youtu.be/6yrD533h4PY https://2.youtu.be/cifXbfOHxNY https://youtu.be/jNPhSK6JKXU https://youtu.be/kLecuN2r_vI https://youtu.be/klbELLi4meA https://youtu.be/7-FvM5de2dw https://youtu.be/BVId0pzACQ4 https://youtu.be/eKkJN7WkCfw
+1. https://youtu.be/6yrD533h4PY
+1. https://2.youtu.be/cifXbfOHxNY 
+1. https://youtu.be/jNPhSK6JKXU
+1. https://youtu.be/kLecuN2r_vI 
+1. https://youtu.be/klbELLi4meA 
+1. https://youtu.be/7-FvM5de2dw 
+1. https://youtu.be/BVId0pzACQ4 
+1. https://youtu.be/eKkJN7WkCfw
 
