@@ -5,7 +5,7 @@ CLIENTS : MADHU ASUNDI
 # QUESTIONS FROM CLIENTS 
 |S.NO|QUESTIONS|TYPE OF QUESTION|ANSWERS TO THE QUESTIONS|
 |----|---------|----------------|------------------------|
-
+|1|
 
 ## Prioritize the identified design objectives
 Priority among various objectives is set through a technique called pair wise comparison chart(PCC)
