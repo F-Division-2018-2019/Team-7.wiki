@@ -16,6 +16,29 @@ CLIENTS : MADHU ASUNDI
 |---------|----------|-------|
 |dimensions|****|0|
 |quality|1|****|
+priortity list:
+1.quality
+2.dimensions
+1.1 design a machine with durable quality.
+
+|function|manua/automatic|cost|
+|--------|---------------|----|
+|manual/ automatic|****|1|
+|portable|0|****|
+priority table:
+1.automatic
+2.cost
+1.2 design a machine which works automatically.
+
+|constraints|materials available|cost|
+|-----------|------------------|----|
+|materials avaialble|****|1|
+|cost|0|****|
+priority table:
+1.materials provided
+2.cost
+1.3 design a machine with available materials.
+
 
  problem defination:
-manufacture a conveyor belt using a durable quality  mmaterials which works automatically with neccessary materials provided.
+manufacture a machine using a durable quality  materials which works automatically with necessary materials provided.
