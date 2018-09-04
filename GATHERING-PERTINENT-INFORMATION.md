@@ -42,6 +42,10 @@ https://youtu.be/6yrD533h4PY https://youtu.be/cifXbfOHxNY https://youtu.be/jNPhS
 2. Pick and place robot.
 3. industrial cargo warehouse 
               
-
+## SOURCES
+BOOKS
+YOUTUBE 
+WWW.INSTUCTABLES.COM
+QUORA
 
 
