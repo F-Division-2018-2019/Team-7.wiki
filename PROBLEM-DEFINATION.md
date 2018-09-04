@@ -12,23 +12,38 @@ CLIENTS : MADHU ASUNDI
 |5|should the machine be portable ?|function|yes|
 |6|should the expences not exceed rs.100000|constraint|yes|
 
+## Prioritize the identified design objectives
+Priority among various objectives is set through a technique called pair wise comparison chart(PCC)
+ 
 |objective|dimensions|quality|
 |---------|----------|-------|
 |dimensions|****|0|
 |quality|1|****|
-priortity list:
-1.quality
-2.dimensions
-1.1 design a machine with durable quality.
 
-|function|manua/automatic|cost|
+## priortity list:
+1. quality
+1. dimensions
+
+PROBLEM DEFINATION VERSION 1.1: 
+
+Design a machine with durable quality and dimensions.
+
+### Establish function 
+
+|function|manual/automatic|cost|
 |--------|---------------|----|
 |manual/ automatic|****|1|
 |portable|0|****|
-priority table:
-1.automatic
-2.cost
-1.2 design a machine which works automatically.
+
+### priority table:
+1. automatic
+1. cost
+
+PROBLEM DEFINATION VERSION 1.2 : 
+
+Design a machine which works automatically and cost.
+
+
 
 |constraints|materials available|cost|
 |-----------|------------------|----|
