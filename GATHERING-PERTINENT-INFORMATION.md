@@ -64,3 +64,7 @@ figure 1.5
 1. https://youtu.be/7-FvM5de2dw 
 1. https://youtu.be/BVId0pzACQ4 
 1. https://youtu.be/eKkJN7WkCfw
+9. https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
+10.https://youtu.be/-69raWQ2DUc
+11.https://youtu.be/lu735ECpGXc
+12.https://youtu.be/LbufOOVkOOM
