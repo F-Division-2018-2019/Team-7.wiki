@@ -20,8 +20,8 @@ Pick and place robots have become commonplace in todays manufacturing environmen
 * IR SENSOR : 
    An infared sensor is an electronic device ,that emits in order to sense some aspects of the sorroundings.An IR sensor can measure the heat of an object as well as detects the motion .These types of sensors measure only infrared radiation , rather than emitting it that is called as passive IR sensor . Usually in infrared spectrum , all the objects radiate some form of thermal radiations . These types of radiations are invisible to our eyes, that can be detected by an infrared sensor .The emitter is simply an IR  LED and the detector is simply an IR  photodiode which is sensitive  to IR light of the same wavelight as that emitted by IR LED .
  
-    
-  ![](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwja2_rn6KjdAhUaXisKHVVjBA0QjRx6BAgBEAU&url=https%3A%2F%2Fwww.flickr.com%2Fphotos%2Flungstruck%2F10779491705&psig=AOvVaw3g0nwW_HUnUH--1Y2AIHXZ&ust=1536406889298246)
+ ![](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)   
+ 
   
 * DC MOTORS : 
           A DC motor is a device which converts electrical energy into mechanical energy.It  is a vital importance for the industry today and is equally  important for engineers to look into the working principle of DC motor in details that we have discussed in this article
@@ -32,7 +32,7 @@ figure 1.5
 * IC COMPONENTS : 
                  Integrated circuit (IC) is also called  microelectronic circuit , microchip ,or chip ,an assembly of electronic components  fabricated as single unit , in which miniaturized active devices(eg. capacitors and resistors) and their interconnections are built up on a thin substrate of semiconductor material. 
 
-
+![](https://www.maxpixel.net/static/photo/1x/Chips-Ic-Electronics-Computer-Circuit-Technology-387354.jpg)
 
 * CONVEYOR BELT  :
                   For the automation in the industries as well as in IT companies machines should be designing models we need proper machines such as conveyor belt .The conveyor belt is the important tool to automated machines .Many industries can use pick and throw machine which can be run by conveyor belt. A conveyor belt is the carrying medium of a belt conveyor system .A belt conveyor system is one of many types systems .A belt conveyor system consists of two or more pulleys , with an endless loop of carrying medium ,the conveyor belt ,that rotates about them .
@@ -64,6 +64,3 @@ figure 1.5
 1. https://youtu.be/7-FvM5de2dw 
 1. https://youtu.be/BVId0pzACQ4 
 1. https://youtu.be/eKkJN7WkCfw
-figure 1.1   ![](https://www.army.mil/e2/c/images/2018/04/05/512587/size0.jpg)
-figure1.2   ![](![](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg?auto=webp&width=901&crop=3:2))
- ![](https://cdn.instructables.com/FCY/PUQF/JKWUSUON/FCYPUQFJKWUSUON.LARGE.jpg?auto=webp&width=901&crop=3:2)
