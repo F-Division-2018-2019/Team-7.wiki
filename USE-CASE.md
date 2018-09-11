@@ -8,7 +8,7 @@
    ![](https://user-images.githubusercontent.com/42735490/45359457-42a6c300-b5ea-11e8-8343-e45d2e47a048.png) 
   
   #  BLACK BOX
-  ![](https://user-images.githubusercontent.com/42687632/45261927-2f98c500-b429-11e8-8c67-2a4513245de2.png)
+
   
   
   ![](https://user-images.githubusercontent.com/42772931/45358547-61578a80-b5e7-11e8-97f5-1470f16af422.png)
