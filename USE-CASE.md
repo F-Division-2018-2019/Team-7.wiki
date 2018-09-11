@@ -4,12 +4,8 @@
      USE CASE DIAGRAM
 ![](https://user-images.githubusercontent.com/42687632/45255621-accf2600-b3a6-11e8-85ef-df403a53b1fd.png)
    
-  
- ![](https://user-images.githubusercontent.com/42687632/45261624-c44cf400-b424-11e8-9709-992d1fc74d3a.png)
-  
- ![](https://user-images.githubusercontent.com/42687632/45261756-5b667b80-b426-11e8-9690-c2fe55754c1e.png)
+  ![](https://user-images.githubusercontent.com/42735490/45359139-3ec67100-b5e9-11e8-9d1d-1a01bca380be.png)
 
-  ![](https://user-images.githubusercontent.com/42687632/45261872-b9e02980-b427-11e8-9cb2-ed808b9df0d3.png)
   
   #  BLACK BOX
   ![](https://user-images.githubusercontent.com/42687632/45261927-2f98c500-b429-11e8-8c67-2a4513245de2.png)
