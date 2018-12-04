@@ -57,5 +57,5 @@ PROBLEM DEFINATION VERSION 1.3 :
 Design a machine with available materials and then the cost should be noted.
 
 
- PROBLEM DEFINATION:
-manufacture a machine using a durable quality  materials which works automatically with necessary materials provided.
+ PROBLEM DEFINITION:
+A conveyor belt in cargo warehouse  which  feasible and helps in detection of boxes ion and separation of boxes according to co lour of cargo boxes , it is also affordable in many factories and also has major function as it can be used in transferring boxes  from one place to another and separate the cargo boxes based on their size , shape,color
