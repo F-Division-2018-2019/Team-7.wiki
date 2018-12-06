@@ -11,3 +11,4 @@
 |4.|bread board|-|1|10cm|
 |5.|jumper wires|plastic and copper|2pks|2 typed jumper wires|
 # 3D DIAGRAM for sprint 1
+![](https://user-images.githubusercontent.com/42687632/49559275-45d4f500-f934-11e8-874e-7a6ddbf84a3a.png)
