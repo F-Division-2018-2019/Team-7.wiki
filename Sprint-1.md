@@ -10,3 +10,4 @@
 |3.|nuts and bolts|stainless steel|30|m3*75mm|
 |4.|bread board|-|1|10cm|
 |5.|jumper wires|plastic and copper|2pks|2 typed jumper wires|
+# 3D DIAGRAM for sprint 1
